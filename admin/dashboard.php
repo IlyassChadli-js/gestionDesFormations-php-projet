@@ -17,6 +17,7 @@ $counts = [
     'sujets' => $pdo->query("SELECT COUNT(*) FROM sujets")->fetchColumn(),
     'cours' => $pdo->query("SELECT COUNT(*) FROM cours")->fetchColumn(),
     'formations' => $pdo->query("SELECT COUNT(*) FROM formations")->fetchColumn(),
+    'dates' => $pdo->query("SELECT COUNT(*) FROM dates_formations")->fetchColumn(),
 ];
 ?>
 
@@ -58,6 +59,11 @@ $counts = [
     <h5 class="mb-2 text-secondary">Total Formations</h5>
     <p class="fs-4 fw-bold text-primary"><?= $counts['formations'] ?></p>
   </div>
+
+  <div class="p-4 bg-white shadow rounded text-center flex-fill" style="min-width: 150px; max-width: 200px;">
+    <h5 class="mb-2 text-secondary">Total Dates</h5>
+    <p class="fs-4 fw-bold text-primary"><?= $counts['dates'] ?></p>
+  </div>
 </div>
 
 
@@ -69,6 +75,7 @@ $counts = [
     <li><a href="manage_sujets.php">Gestion des Sujets</a></li>
     <li><a href="manage_cours.php">Gestion des Cours</a></li>
     <li><a href="manage_formations.php">Gestion des Formations</a></li>
+    <li><a href="manage_dates.php">Gestion des Dates</a></li>
 </ul>
 </main>
 <?php include('../includes/footer.php'); ?>

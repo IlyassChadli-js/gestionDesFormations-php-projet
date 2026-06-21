@@ -54,12 +54,12 @@ INSERT INTO formations (id_cours, id_ville, id_formateur, prix) VALUES
 
 -- Dates des formations (chaque formation peut avoir plusieurs dates)
 INSERT INTO dates_formations (id_formation, date) VALUES
-(1, '2025-06-10'),
-(1, '2025-07-15'),
-(2, '2025-07-05'),
-(3, '2025-08-15'),
-(4, '2025-09-01'),
-(4, '2025-09-20');
+(1, '2026-06-10'),
+(1, '2026-07-15'),
+(2, '2026-07-05'),
+(3, '2026-08-15'),
+(4, '2026-09-01'),
+(4, '2026-09-20');
 
 -- Utilisateurs (mot de passe = test1234)
 -- Hashed using password_hash('test1234', PASSWORD_DEFAULT)
